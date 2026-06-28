@@ -1,0 +1,14 @@
+/Users/heo/AsyncPokemonApp/bin/Debug/net10.0/AsyncPokemonApp
+/Users/heo/AsyncPokemonApp/bin/Debug/net10.0/AsyncPokemonApp.deps.json
+/Users/heo/AsyncPokemonApp/bin/Debug/net10.0/AsyncPokemonApp.runtimeconfig.json
+/Users/heo/AsyncPokemonApp/bin/Debug/net10.0/AsyncPokemonApp.dll
+/Users/heo/AsyncPokemonApp/bin/Debug/net10.0/AsyncPokemonApp.pdb
+/Users/heo/AsyncPokemonApp/obj/Debug/net10.0/AsyncPokemonApp.GeneratedMSBuildEditorConfig.editorconfig
+/Users/heo/AsyncPokemonApp/obj/Debug/net10.0/AsyncPokemonApp.AssemblyInfoInputs.cache
+/Users/heo/AsyncPokemonApp/obj/Debug/net10.0/AsyncPokemonApp.AssemblyInfo.cs
+/Users/heo/AsyncPokemonApp/obj/Debug/net10.0/AsyncPokemonApp.csproj.CoreCompileInputs.cache
+/Users/heo/AsyncPokemonApp/obj/Debug/net10.0/AsyncPokemonApp.dll
+/Users/heo/AsyncPokemonApp/obj/Debug/net10.0/refint/AsyncPokemonApp.dll
+/Users/heo/AsyncPokemonApp/obj/Debug/net10.0/AsyncPokemonApp.pdb
+/Users/heo/AsyncPokemonApp/obj/Debug/net10.0/AsyncPokemonApp.genruntimeconfig.cache
+/Users/heo/AsyncPokemonApp/obj/Debug/net10.0/ref/AsyncPokemonApp.dll
