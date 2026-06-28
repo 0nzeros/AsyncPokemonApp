@@ -12,3 +12,4 @@
 /Users/heo/AsyncPokemonApp/obj/Debug/net10.0/AsyncPokemonApp.pdb
 /Users/heo/AsyncPokemonApp/obj/Debug/net10.0/AsyncPokemonApp.genruntimeconfig.cache
 /Users/heo/AsyncPokemonApp/obj/Debug/net10.0/ref/AsyncPokemonApp.dll
+/Users/heo/AsyncPokemonApp/obj/Debug/net10.0/AsyncPokemonApp.sourcelink.json
